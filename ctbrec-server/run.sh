@@ -12,7 +12,7 @@ if ! [ -f "${HOME}/server/ffmpeg/ffmpeg" ]; then
 fi
 
 cd "${HOME}/server"
-java -Xmx1024m \
+exec java -Xmx1024m \
      -cp "ctbrec-server-$VERSION-final.jar" \
      -Dctbrec.config=server.json \
      ctbrec.recorder.server.HttpServer
