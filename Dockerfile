@@ -4,6 +4,7 @@ RUN apk add --update --no-cache \
         ffmpeg \
         openjdk25-jre-headless \
         su-exec \
+        ttf-dejavu \
         tzdata
 
 COPY ctbrec-server /home/ctbrec/server
