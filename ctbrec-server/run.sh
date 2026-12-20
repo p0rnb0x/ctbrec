@@ -1,6 +1,6 @@
 #!/bin/sh -e
 
-VERSION=5.4.14
+VERSION=5.4.16
 
 if ! [ -f "${HOME}/.config/ctbrec/$VERSION/server.json" ]; then
     mkdir -p "${HOME}/.config/ctbrec/$VERSION"
